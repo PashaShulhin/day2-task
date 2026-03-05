@@ -1,0 +1,10 @@
+# Advent of Code 2024 – Day 2
+
+Solution for Day 2 (Part 1).
+
+Rules:
+- Levels must be strictly increasing or strictly decreasing
+- Adjacent difference must be between 1 and 3
+
+Run with:
+node day2.js
